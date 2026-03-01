@@ -1,0 +1,27 @@
+{
+  "stats": {
+    "total": 1,
+    "inProgress": 0,
+    "completed": 1,
+    "abandoned": 0,
+    "lastUpdated": "2026-03-01"
+  },
+  "ideas": [
+    {
+      "id": "clawhub-lab",
+      "title": "ClawHub Lab 自动探索系统",
+      "date": "2026-02-28",
+      "status": "completed",
+      "statusEmoji": "✅",
+      "tags": ["AI", "自动化", "Skills"],
+      "summary": "定时任务自动探索 ClawHub Skills，生成分析报告并展示在主页",
+      "file": "ideas/2026-02-28-clawhub-lab.md",
+      "url": "https://github.com/kongshan001/brainstorm/blob/main/ideas/2026-02-28-clawhub-lab.md"
+    }
+  ],
+  "tags": [
+    { "name": "AI", "count": 1 },
+    { "name": "自动化", "count": 1 },
+    { "name": "Skills", "count": 1 }
+  ]
+}
