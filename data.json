@@ -1,12 +1,23 @@
 {
   "stats": {
-    "total": 1,
+    "total": 2,
     "inProgress": 0,
     "completed": 1,
     "abandoned": 0,
     "lastUpdated": "2026-03-01"
   },
   "ideas": [
+    {
+      "id": "voice-first-mobile",
+      "title": "语音优先的手机交互未来",
+      "date": "2026-03-01",
+      "status": "idea",
+      "statusEmoji": "💡",
+      "tags": ["AI", "语音交互", "未来科技", "手机"],
+      "summary": "未来手机可能不再需要 GUI，完全依赖语音对话交互。用户告诉手机想要什么，手机通过语音确认结果。",
+      "file": "ideas/2026-03-01-voice-first-mobile.md",
+      "url": "https://github.com/kongshan001/brainstorm/blob/main/ideas/2026-03-01-voice-first-mobile.md"
+    },
     {
       "id": "clawhub-lab",
       "title": "ClawHub Lab 自动探索系统",
@@ -20,7 +31,10 @@
     }
   ],
   "tags": [
-    { "name": "AI", "count": 1 },
+    { "name": "AI", "count": 2 },
+    { "name": "语音交互", "count": 1 },
+    { "name": "未来科技", "count": 1 },
+    { "name": "手机", "count": 1 },
     { "name": "自动化", "count": 1 },
     { "name": "Skills", "count": 1 }
   ]
